@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Fifteen ratios across liquidity, leverage, coverage, profitability and efficiency",
+    "Current year against an optional prior year, with a favourable or unfavourable flag",
+    "Plain-English note beside every ratio",
+    "Uses a realistic two-year manufacturer as the starting example",
+    "Runs in the browser, with nothing sent anywhere"
+  ],
+  "how": "Liquidity is `current assets / current liabilities` (quick removes inventory). Leverage is `total liabilities / equity`. Margins divide each profit line by revenue. ROA and ROE use year-end assets and equity. A rise is favourable for most ratios, but a rise in debt to equity or DSO is not.",
+  "topics": ["financial-ratios", "financial-statements", "bookkeeping", "accounting"]
+}

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" style="--accent:#0e7490">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financial Ratio Analyzer · Free Open-Source Calculator</title>
+<meta name="description" content="Enter a few statement lines and get liquidity, leverage, efficiency and profitability ratios explained.">
+<meta property="og:title" content="Financial Ratio Analyzer">
+<meta property="og:description" content="Enter a few statement lines and get liquidity, leverage, efficiency and profitability ratios explained.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://essa-shakeel.github.io/financial-ratio-analyzer/">
+<meta property="og:image" content="https://essa-shakeel.github.io/financial-ratio-analyzer/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://essa-shakeel.github.io/financial-ratio-analyzer/assets/og.png">
+<meta name="theme-color" content="#0e7490">
+<meta name="author" content="Essa Shakeel">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e7490'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://essa-shakeel.github.io/finance-100/">Finance 100</a>
+  <span class="tag">#79 · Business & Freelance</span>
+  <a class="gh" href="https://github.com/Essa-Shakeel/financial-ratio-analyzer">View source on GitHub</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Financial Ratio Analyzer</h1>
+    <p class="lead">Enter a few statement lines and get liquidity, leverage, efficiency and profitability ratios explained.</p>
+  </section>
+
+  <div class="grid">
+    <form id="inputs" class="card" autocomplete="off" onsubmit="return false">
+      <h2>Your numbers</h2>
+      <p class="muted">Figures are in dollars, from the income statement and balance sheet. The prior year is optional: clear it, or leave it at zero, to skip the year-over-year arrows.</p>
+      <div class="row">
+        <label class="field"><span>Revenue, prior year</span><input type="number" name="prior_revenue" value="3920000" min="0" step="any"></label>
+        <label class="field"><span>Revenue, current year</span><input type="number" name="cur_revenue" value="4286400" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Cost of goods sold, prior year</span><input type="number" name="prior_cogs" value="2861600" min="0" step="any"></label>
+        <label class="field"><span>Cost of goods sold, current year</span><input type="number" name="cur_cogs" value="3088700" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Operating income (EBIT), prior year</span><input type="number" name="prior_ebit" value="286400" step="any"></label>
+        <label class="field"><span>Operating income (EBIT), current year</span><input type="number" name="cur_ebit" value="301900" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Interest expense, prior year</span><input type="number" name="prior_interest" value="41200" min="0" step="any"></label>
+        <label class="field"><span>Interest expense, current year</span><input type="number" name="cur_interest" value="47600" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Net income, prior year</span><input type="number" name="prior_netIncome" value="178300" step="any"></label>
+        <label class="field"><span>Net income, current year</span><input type="number" name="cur_netIncome" value="201450" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Current assets, prior year</span><input type="number" name="prior_currentAssets" value="1142500" min="0" step="any"></label>
+        <label class="field"><span>Current assets, current year</span><input type="number" name="cur_currentAssets" value="1236800" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Inventory, prior year</span><input type="number" name="prior_inventory" value="486200" min="0" step="any"></label>
+        <label class="field"><span>Inventory, current year</span><input type="number" name="cur_inventory" value="531300" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Cash, prior year</span><input type="number" name="prior_cash" value="96400" min="0" step="any"></label>
+        <label class="field"><span>Cash, current year</span><input type="number" name="cur_cash" value="118750" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Receivables, prior year</span><input type="number" name="prior_receivables" value="531900" min="0" step="any"></label>
+        <label class="field"><span>Receivables, current year</span><input type="number" name="cur_receivables" value="571200" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Current liabilities, prior year</span><input type="number" name="prior_currentLiabilities" value="808700" min="0" step="any"></label>
+        <label class="field"><span>Current liabilities, current year</span><input type="number" name="cur_currentLiabilities" value="812600" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Total assets, prior year</span><input type="number" name="prior_totalAssets" value="2654300" min="0" step="any"></label>
+        <label class="field"><span>Total assets, current year</span><input type="number" name="cur_totalAssets" value="2831900" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Total liabilities, prior year</span><input type="number" name="prior_totalLiabilities" value="1520800" min="0" step="any"></label>
+        <label class="field"><span>Total liabilities, current year</span><input type="number" name="cur_totalLiabilities" value="1612300" min="0" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Owners equity, prior year</span><input type="number" name="prior_equity" value="1133500" step="any"></label>
+        <label class="field"><span>Owners equity, current year</span><input type="number" name="cur_equity" value="1219600" step="any"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Operating cash flow, prior year</span><input type="number" name="prior_ocf" value="302600" step="any"></label>
+        <label class="field"><span>Operating cash flow, current year</span><input type="number" name="cur_ocf" value="264800" step="any"></label>
+      </div>
+    </form>
+    <section id="results" class="card" aria-live="polite">
+      <h2>Results</h2>
+      <div id="kpis" class="kpis"></div>
+      <p class="note" id="verdict"></p>
+      <h3>Ratios, current year against prior</h3>
+      <div id="table"></div>
+    </section>
+  </div>
+
+  <section class="card how">
+    <h2>How it works</h2>
+    <p>Each ratio is one line from the statements, divided by another. Liquidity ratios use <code>current assets / current liabilities</code>, with the <code>quick</code> version taking out inventory and the <code>cash</code> version using only cash. The <strong>operating cash flow ratio</strong> is <code>operating cash flow / current liabilities</code>.</p>
+    <p>Leverage: <code>debt to equity = total liabilities / owners equity</code>, and <code>debt ratio = total liabilities / total assets</code>. Coverage: <code>interest coverage = EBIT / interest expense</code>. Profitability: margins are over revenue, and <code>ROA = net income / total assets</code>, <code>ROE = net income / owners equity</code>, both at year end.</p>
+    <p>Efficiency: <code>asset turnover = revenue / total assets</code>, <code>inventory turnover = cost of goods sold / inventory</code>, and <code>DSO = receivables / revenue x 365</code>. Credit sales are not on most statements, so DSO uses revenue and reads a little low if many sales are for cash.</p>
+    <p>The arrow compares the current year with the prior year. A rise in a ratio like the current ratio is favourable. A rise in debt to equity is unfavourable. The tool does not adjust for industry norms, one-off items or year-end window dressing.</p>
+    <p>Limits: the figures are as entered and are not audited. Balance sheet ratios use year-end values, not averages. Use them to ask questions of the numbers, not as a verdict on the business.</p>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  Built by <a href="https://www.essashakeel.com">Essa Shakeel</a> ·
+  <a href="https://github.com/Essa-Shakeel/financial-ratio-analyzer">Source code (MIT)</a> ·
+  Part of <a href="https://essa-shakeel.github.io/finance-100/">Finance 100</a>, 100 free open-source money tools.<br>
+  Educational tool, not financial advice. Runs 100% in your browser: nothing you type is sent anywhere.
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "financial-ratio-analyzer",
+  "version": "1.0.0",
+  "description": "Enter a few statement lines and get liquidity, leverage, efficiency and profitability ratios explained.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/financial-ratio-analyzer/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
